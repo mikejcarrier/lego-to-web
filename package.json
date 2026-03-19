@@ -1,0 +1,32 @@
+{
+  "name": "lego-to-web",
+  "version": "1.0.0",
+  "description": "Convert BrickLink Studio / LDraw models to web-ready Three.js scenes with a sketch aesthetic",
+  "type": "module",
+  "main": "convert.mjs",
+  "bin": {
+    "lego-to-web": "convert.mjs"
+  },
+  "scripts": {
+    "convert": "node convert.mjs --config example-config.mjs"
+  },
+  "keywords": [
+    "lego",
+    "ldraw",
+    "bricklink-studio",
+    "three.js",
+    "threejs",
+    "glb",
+    "gltf",
+    "3d",
+    "webgl",
+    "sketch",
+    "architectural"
+  ],
+  "author": "Michael Carrier",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/michaelcarrier/lego-to-web"
+  }
+}
